@@ -1,0 +1,18 @@
+{
+  "name": "moderation-bot",
+  "version": "1.0.0",
+  "description": "A Discord moderation bot (welcome, automod, moderation commands, logging).",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
